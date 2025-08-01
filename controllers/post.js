@@ -6,7 +6,7 @@ exports.getPosts = async (req, res, next) => {
 		const userId = req.query.id;
 		const query = {};
 		let data;
-
+		
 		if (userId) {
 			query.user = userId;
 			data = await Post.find(query);
